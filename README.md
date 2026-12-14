@@ -2,7 +2,8 @@
 # GIRAF: Motion Capture-Based Robot Teleoperation
 
 **Stanford Biomimetics & Dexterous Manipulation Lab (BDML) | SURI Research Fellowship | Summer 2026**
-[suri poster compressed.pdf](https://github.com/user-attachments/files/36352635/suri.poster.compressed.pdf)
+<img width="679" height="677" alt="Screenshot 2026-12-14 at 5 34 34 PM" src="https://github.com/user-attachments/assets/58ef6f61-9cda-4d3a-bfc9-61a9a637a6ee" />
+
 
 ## Overview
 
