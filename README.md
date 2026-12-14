@@ -2,6 +2,7 @@
 # GIRAF: Motion Capture-Based Robot Teleoperation
 
 **Stanford Biomimetics & Dexterous Manipulation Lab (BDML) | SURI Research Fellowship | Summer 2026**
+[suri poster compressed.pdf](https://github.com/user-attachments/files/36352635/suri.poster.compressed.pdf)
 
 ## Overview
 
@@ -10,6 +11,14 @@ This project develops an intuitive, real-time teleoperation system for GIRAF, a 
 The goal is to improve the accessibility and efficiency of robotic manipulation while providing an interface for collecting human demonstration data for future robot learning applications.
 
 The project integrates motion capture, robotic kinematics, real-time control, physics-based simulation, and physical hardware into an end-to-end teleoperation pipeline.
+
+## Project Demonstrations
+
+https://github.com/user-attachments/assets/6a1581a6-5635-4200-a745-99c214ac137e
+
+https://github.com/user-attachments/assets/ac6a0f8f-5375-4c46-90f0-811115f92734
+
+https://github.com/user-attachments/assets/b46c8483-7c29-491e-b6c0-92a1c0ab31c3
 
 ## Key Features
 
